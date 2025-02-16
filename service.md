@@ -78,5 +78,10 @@
 </footer>
 
 </body>
-</html>
+</html><div>
+    <h1>Nos Services</h1>
+    <img src="https://images.unsplash.com/photo-1533573243-09f4db17a457" alt="Chantier de construction en Afrique" width="800" height="500">
+    <p>Nous offrons des services de génie civil, de construction et d'aménagement pour des projets d'infrastructure de grande envergure.</p>
+</div>
+
 
