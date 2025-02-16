@@ -77,4 +77,9 @@
 </footer>
 
 </body>
-</html>
+</html><div>
+    <h1>Nos Projets</h1>
+    <img src="https://images.unsplash.com/photo-1570589600549-d9b8d5e4085f" alt="Projet d'infrastructure en Afrique" width="800" height="500">
+    <p>Découvrez nos projets réalisés et en cours, contribuant au développement de l'Afrique.</p>
+</div>
+
