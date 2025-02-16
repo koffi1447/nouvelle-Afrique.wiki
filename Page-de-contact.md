@@ -74,4 +74,9 @@
 </footer>
 
 </body>
-</html>
+</html><div>
+    <h1>Contactez-nous</h1>
+    <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" alt="Équipe professionnelle en Afrique" width="800" height="500">
+    <p>Pour toute question ou demande, n'hésitez pas à nous contacter par téléphone ou email.</p>
+</div>
+
